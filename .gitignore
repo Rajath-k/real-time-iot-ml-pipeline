@@ -1,0 +1,7 @@
+__pycache__/
+*.pkl
+*.pyc
+*.txt
+.env
+airflow/logs/
+airflow/simple_auth_manager_passwords.json.generated
